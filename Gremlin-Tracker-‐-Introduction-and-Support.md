@@ -1,5 +1,5 @@
 
-# Welcome to the Gremlin Tracker Wiki!
+# Welcome to the Gremlin Tracker!
 
 ### Track and vanquish your household gremlins.
 
@@ -29,4 +29,4 @@ Built with a modern, card-based design and seamless iCloud sync, Gremlin Tracker
 ## Support
 For any questions, bug reports, or feedback, please don't hesitate to contact our support team. We'd love to hear from you!
 
-* **Email:** [[gremlin-tracker-support@shriansh.com](mailto:gremlin-tracker-support@shriansh.com)](mailto:gremlin-tracker-support@shriansh.com)
+* **Email:** gremlin-tracker-support@shriansh.com
