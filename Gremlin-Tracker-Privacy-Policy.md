@@ -1,12 +1,10 @@
-Of course. Here is a straightforward privacy policy for "Gremlin Tracker" that addresses your key points. You can use this text on a simple webpage to get the URL you need for App Store Connect.
-
 Privacy Policy for Gremlin Tracker
 Effective Date: August 8, 2025
 
-Introduction
+### Introduction
 Welcome to Gremlin Tracker. This privacy policy explains how your information is handled when you use our application. Your privacy is critically important to us.
 
-Data Storage
+### Data Storage
 Gremlin Tracker allows you to create tasks that include photos, notes, and tags. To enable collaboration and syncing, a user identifier (either an anonymized ID from "Sign in with Apple" or a name you provide) is associated with the content you create.
 
 All of this data is stored exclusively on your personal devices and in your private iCloud account.
